@@ -22,7 +22,7 @@ It downloads about 70 MB, and later runs reuse those files. You still need inter
 
 ### Option for in tutorial: Google Colab (nothing to install)
 
-[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/hayesla/nesse_sunpy/blob/main/sunpy_tutorial.ipynb)
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/hayesla/nessee_sunpy/blob/main/sunpy_tutorial.ipynb)
 
 1. Click the badge and sign in with a Google account.
 2. Run the first code cell. It installs SunPy and takes a few minutes.
