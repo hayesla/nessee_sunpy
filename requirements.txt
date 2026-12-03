@@ -1,0 +1,6 @@
+sunpy[all]>=8.0.1
+stixpy>=0.3
+sunkit-image>=0.7
+sunkit-instruments>=0.6.2
+jupyterlab
+ipywidgets
